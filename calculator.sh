@@ -1,1 +1,3 @@
-x=a+b+C
+#!/bin/bash
+#Addition Function
+X=1+2
